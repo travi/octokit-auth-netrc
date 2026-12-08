@@ -12,6 +12,6 @@ jobs:
       id-token: write
       issues: write
       pull-requests: write
-    uses: form8ion/.github/.github/workflows/release-package.yml@dc9c8e3f17b2501a2d8be852b009d501106274e3 # master
+    uses: form8ion/.github/.github/workflows/release-package.yml@38fe617131b4619403c717259429dab7f0b1705a # master
     secrets:
       NPM_TOKEN: ${{ secrets.NPM_PUBLISH_TOKEN }}
