@@ -69,7 +69,7 @@
     "chai": "6.3.0",
     "commitlint-config-travi": "1.4.74",
     "cross-env": "10.1.0",
-    "cz-conventional-changelog": "5.0.0",
+    "cz-conventional-changelog": "5.0.1",
     "debug": "4.4.3",
     "fetch-mock": "npm:@gr2m/fetch-mock@9.11.0-pull-request-644.1",
     "gherkin-lint": "4.2.4",
